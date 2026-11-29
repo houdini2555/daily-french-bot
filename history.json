@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Avoir les coudées franches",
-    "date": "2026-09-29"
-  },
-  {
-    "expression": "Jeter un pavé dans la mare",
-    "date": "2026-09-29"
-  },
-  {
-    "expression": "Servir de faire-valoir",
-    "date": "2026-09-29"
-  },
-  {
-    "expression": "Accorder ses violons",
-    "date": "2026-09-29"
-  },
-  {
-    "expression": "Se brûler les ailes",
-    "date": "2026-09-29"
-  },
-  {
     "expression": "Brûler ses vaisseaux",
     "date": "2026-09-30"
   },
@@ -958,5 +938,25 @@
   {
     "expression": "Se mettre le doigt dans l'œil",
     "date": "2026-11-28"
+  },
+  {
+    "expression": "Tourner autour du pot",
+    "date": "2026-11-29"
+  },
+  {
+    "expression": "Faire la grasse matinée",
+    "date": "2026-11-29"
+  },
+  {
+    "expression": "S'emmêler les pinceaux",
+    "date": "2026-11-29"
+  },
+  {
+    "expression": "Taper dans l'œil de quelqu'un",
+    "date": "2026-11-29"
+  },
+  {
+    "expression": "Garder son sang-froid",
+    "date": "2026-11-29"
   }
 ]
