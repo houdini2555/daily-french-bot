@@ -48,10 +48,11 @@ Return the answer strictly as a JSON list with this exact structure:
     "ipa": "IPA transcription",
     "example": "French example sentence",
     "translations": {{
-      "ENG": "English translation of word (Example: 'English translation of sentence')",
-      "ITA": "Italian translation of word (Example: 'Italian translation of sentence')",
-      "HEB": "Hebrew translation of word (Example: 'Hebrew translation of sentence')",
-      "GER": "German translation of word (Example: 'German translation of sentence')"
+      "EN": "English translation of word (Example: 'English translation of sentence')",
+      "IT": "Italian translation of word (Example: 'Italian translation of sentence')",          
+      "ES": "Spanish translation of word (Example: 'Spanish translation of sentence')",
+      "HE" "Hebrew translation of word (Example: 'Hebrew translation of sentence')",
+      "DE": "German translation of word (Example: 'German translation of sentence')"
     }}
   }}
 ]
