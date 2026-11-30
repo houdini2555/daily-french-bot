@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Brûler ses vaisseaux",
-    "date": "2026-09-30"
-  },
-  {
-    "expression": "Se piquer au jeu",
-    "date": "2026-09-30"
-  },
-  {
-    "expression": "Lever le lièvre",
-    "date": "2026-09-30"
-  },
-  {
-    "expression": "Prendre son bâton de pèlerin",
-    "date": "2026-09-30"
-  },
-  {
-    "expression": "Faire volte-face",
-    "date": "2026-09-30"
-  },
-  {
     "expression": "Battre en brèche",
     "date": "2026-10-01"
   },
@@ -978,5 +958,25 @@
   {
     "expression": "Raconter des salades",
     "date": "2026-11-29"
+  },
+  {
+    "expression": "Avoir la frite",
+    "date": "2026-11-30"
+  },
+  {
+    "expression": "Poser une colle",
+    "date": "2026-11-30"
+  },
+  {
+    "expression": "Coûter les yeux de la tête",
+    "date": "2026-11-30"
+  },
+  {
+    "expression": "Tomber à pic",
+    "date": "2026-11-30"
+  },
+  {
+    "expression": "Prendre son courage à deux mains",
+    "date": "2026-11-30"
   }
 ]
