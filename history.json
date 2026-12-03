@@ -1,45 +1,5 @@
 [
   {
-    "expression": "Battre en brèche",
-    "date": "2026-10-01"
-  },
-  {
-    "expression": "Faire le lit de",
-    "date": "2026-10-01"
-  },
-  {
-    "expression": "Avoir le vent en poupe",
-    "date": "2026-10-01"
-  },
-  {
-    "expression": "Prendre le contre-pied",
-    "date": "2026-10-01"
-  },
-  {
-    "expression": "Mettre la charrue avant les bœufs",
-    "date": "2026-10-01"
-  },
-  {
-    "expression": "Montrer patte blanche",
-    "date": "2026-10-02"
-  },
-  {
-    "expression": "Faire mouche",
-    "date": "2026-10-02"
-  },
-  {
-    "expression": "Marcher sur des œufs",
-    "date": "2026-10-02"
-  },
-  {
-    "expression": "Avoir un violon d'Ingres",
-    "date": "2026-10-02"
-  },
-  {
-    "expression": "Mener quelqu'un en bateau",
-    "date": "2026-10-02"
-  },
-  {
     "expression": "Lâcher du lest",
     "date": "2026-10-04"
   },
@@ -978,5 +938,25 @@
   {
     "expression": "Prendre son courage à deux mains",
     "date": "2026-11-30"
+  },
+  {
+    "expression": "Avoir l'embarras du choix",
+    "date": "2026-12-03"
+  },
+  {
+    "expression": "Prendre du recul",
+    "date": "2026-12-03"
+  },
+  {
+    "expression": "Mettre du baume au cœur",
+    "date": "2026-12-03"
+  },
+  {
+    "expression": "Passer un savon",
+    "date": "2026-12-03"
+  },
+  {
+    "expression": "Prendre le dessus",
+    "date": "2026-12-03"
   }
 ]
