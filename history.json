@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Mettre de la poudre aux yeux",
-    "date": "2026-10-05"
-  },
-  {
-    "expression": "Faire long feu",
-    "date": "2026-10-05"
-  },
-  {
-    "expression": "Apporter sa pierre à l'édifice",
-    "date": "2026-10-05"
-  },
-  {
-    "expression": "Prendre de la bouteille",
-    "date": "2026-10-05"
-  },
-  {
-    "expression": "Entrer dans le vif du sujet",
-    "date": "2026-10-05"
-  },
-  {
     "expression": "Séparer le bon grain de l'ivraie",
     "date": "2026-10-06"
   },
@@ -958,5 +938,25 @@
   {
     "expression": "Donner carte blanche",
     "date": "2026-12-04"
+  },
+  {
+    "expression": "Baisser les bras",
+    "date": "2026-12-05"
+  },
+  {
+    "expression": "Se creuser les méninges",
+    "date": "2026-12-05"
+  },
+  {
+    "expression": "Tomber dans le panneau",
+    "date": "2026-12-05"
+  },
+  {
+    "expression": "Mener en bateau",
+    "date": "2026-12-05"
+  },
+  {
+    "expression": "Avoir le compas dans l'œil",
+    "date": "2026-12-05"
   }
 ]
