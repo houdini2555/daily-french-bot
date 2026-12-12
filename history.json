@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Porter aux nues",
-    "date": "2026-10-12"
-  },
-  {
-    "expression": "Trouver à redire",
-    "date": "2026-10-12"
-  },
-  {
-    "expression": "Payer les pots cassés",
-    "date": "2026-10-12"
-  },
-  {
-    "expression": "Prendre du champ",
-    "date": "2026-10-12"
-  },
-  {
-    "expression": "Faire de la figuration",
-    "date": "2026-10-12"
-  },
-  {
     "expression": "De fil en aiguille",
     "date": "2026-10-13"
   },
@@ -998,5 +978,25 @@
   {
     "expression": "Tirer les vers du nez",
     "date": "2026-12-11"
+  },
+  {
+    "expression": "Manger sur le pouce",
+    "date": "2026-12-12"
+  },
+  {
+    "expression": "Avoir un coup de pompe",
+    "date": "2026-12-12"
+  },
+  {
+    "expression": "Tomber des nues",
+    "date": "2026-12-12"
+  },
+  {
+    "expression": "Perdre les pédales",
+    "date": "2026-12-12"
+  },
+  {
+    "expression": "Être fleur bleue",
+    "date": "2026-12-12"
   }
 ]
