@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Jeter son dévolu sur",
-    "date": "2026-10-16"
-  },
-  {
-    "expression": "Accuser le coup",
-    "date": "2026-10-16"
-  },
-  {
-    "expression": "Arrondir les angles",
-    "date": "2026-10-16"
-  },
-  {
-    "expression": "Prendre le pas sur",
-    "date": "2026-10-16"
-  },
-  {
-    "expression": "Remuer le couteau dans la plaie",
-    "date": "2026-10-16"
-  },
-  {
     "expression": "Faire de nécessité vertu",
     "date": "2026-10-17"
   },
@@ -998,5 +978,25 @@
   {
     "expression": "Être sur des charbons ardents",
     "date": "2026-12-15"
+  },
+  {
+    "expression": "Se serrer la ceinture",
+    "date": "2026-12-16"
+  },
+  {
+    "expression": "Prendre au pied de la lettre",
+    "date": "2026-12-16"
+  },
+  {
+    "expression": "Broyer du noir",
+    "date": "2026-12-16"
+  },
+  {
+    "expression": "Se jeter dans la gueule du loup",
+    "date": "2026-12-16"
+  },
+  {
+    "expression": "Avoir l'eau à la bouche",
+    "date": "2026-12-16"
   }
 ]
