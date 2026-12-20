@@ -1,45 +1,5 @@
 [
   {
-    "expression": "Prendre ombrage de",
-    "date": "2026-10-18"
-  },
-  {
-    "expression": "Faire grief de quelque chose à quelqu'un",
-    "date": "2026-10-18"
-  },
-  {
-    "expression": "Pêcher en eau trouble",
-    "date": "2026-10-18"
-  },
-  {
-    "expression": "Avoir l'art et la manière",
-    "date": "2026-10-18"
-  },
-  {
-    "expression": "Redorer son blason",
-    "date": "2026-10-18"
-  },
-  {
-    "expression": "Prendre faits et causes pour quelqu'un",
-    "date": "2026-10-19"
-  },
-  {
-    "expression": "Faire la part belle à",
-    "date": "2026-10-19"
-  },
-  {
-    "expression": "Donner du grain à moudre",
-    "date": "2026-10-19"
-  },
-  {
-    "expression": "Battre sa coulpe",
-    "date": "2026-10-19"
-  },
-  {
-    "expression": "Partir la fleur au fusil",
-    "date": "2026-10-19"
-  },
-  {
     "expression": "Faire des gorges chaudes de quelque chose",
     "date": "2026-10-21"
   },
@@ -998,5 +958,25 @@
   {
     "expression": "Tomber à l'eau",
     "date": "2026-12-17"
+  },
+  {
+    "expression": "Mettre les bouchées doubles",
+    "date": "2026-12-20"
+  },
+  {
+    "expression": "Être au pied du mur",
+    "date": "2026-12-20"
+  },
+  {
+    "expression": "Avoir le vent en poupe",
+    "date": "2026-12-20"
+  },
+  {
+    "expression": "Prendre le large",
+    "date": "2026-12-20"
+  },
+  {
+    "expression": "En voir de toutes les couleurs",
+    "date": "2026-12-20"
   }
 ]
