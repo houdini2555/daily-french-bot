@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Faire des gorges chaudes de quelque chose",
-    "date": "2026-10-21"
-  },
-  {
-    "expression": "Mettre les pieds dans le plat",
-    "date": "2026-10-21"
-  },
-  {
-    "expression": "Vider son sac",
-    "date": "2026-10-21"
-  },
-  {
-    "expression": "Faire la sourde oreille",
-    "date": "2026-10-21"
-  },
-  {
-    "expression": "Pédaler dans la semoule",
-    "date": "2026-10-21"
-  },
-  {
     "expression": "Faire le dos rond",
     "date": "2026-10-22"
   },
@@ -978,5 +958,25 @@
   {
     "expression": "En voir de toutes les couleurs",
     "date": "2026-12-20"
+  },
+  {
+    "expression": "Faire la sourde oreille",
+    "date": "2026-12-21"
+  },
+  {
+    "expression": "Mettre les pieds dans le plat",
+    "date": "2026-12-21"
+  },
+  {
+    "expression": "Jeter de la poudre aux yeux",
+    "date": "2026-12-21"
+  },
+  {
+    "expression": "Avoir les dents longues",
+    "date": "2026-12-21"
+  },
+  {
+    "expression": "Jeter l'éponge",
+    "date": "2026-12-21"
   }
 ]
