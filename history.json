@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Être logé à la même enseigne",
-    "date": "2026-10-26"
-  },
-  {
-    "expression": "Faire la pluie et le beau temps",
-    "date": "2026-10-26"
-  },
-  {
-    "expression": "Travailler d'arrache-pied",
-    "date": "2026-10-26"
-  },
-  {
-    "expression": "Avoir la tête sur les épaules",
-    "date": "2026-10-26"
-  },
-  {
-    "expression": "Tirer une affaire au clair",
-    "date": "2026-10-26"
-  },
-  {
     "expression": "S'inscrire en faux",
     "date": "2026-10-27"
   },
@@ -958,5 +938,25 @@
   {
     "expression": "Faire profil bas",
     "date": "2026-12-25"
+  },
+  {
+    "expression": "Avoir la tête sur les épaules",
+    "date": "2026-12-26"
+  },
+  {
+    "expression": "Donner un coup de main",
+    "date": "2026-12-26"
+  },
+  {
+    "expression": "Avoir le mal du pays",
+    "date": "2026-12-26"
+  },
+  {
+    "expression": "Se faire une raison",
+    "date": "2026-12-26"
+  },
+  {
+    "expression": "Jeter l'argent par les fenêtres",
+    "date": "2026-12-26"
   }
 ]
