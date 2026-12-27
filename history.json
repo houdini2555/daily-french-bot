@@ -1,25 +1,5 @@
 [
   {
-    "expression": "S'inscrire en faux",
-    "date": "2026-10-27"
-  },
-  {
-    "expression": "Trancher dans le vif",
-    "date": "2026-10-27"
-  },
-  {
-    "expression": "Prendre de la hauteur",
-    "date": "2026-10-27"
-  },
-  {
-    "expression": "Être tiré à quatre épingles",
-    "date": "2026-10-27"
-  },
-  {
-    "expression": "Avoir barre sur quelqu'un",
-    "date": "2026-10-27"
-  },
-  {
     "expression": "Être au four et au moulin",
     "date": "2026-10-28"
   },
@@ -958,5 +938,25 @@
   {
     "expression": "Jeter l'argent par les fenêtres",
     "date": "2026-12-26"
+  },
+  {
+    "expression": "Montrer patte blanche",
+    "date": "2026-12-27"
+  },
+  {
+    "expression": "Être aux anges",
+    "date": "2026-12-27"
+  },
+  {
+    "expression": "Être tiré à quatre épingles",
+    "date": "2026-12-27"
+  },
+  {
+    "expression": "Prendre des gants",
+    "date": "2026-12-27"
+  },
+  {
+    "expression": "Pousser le bouchon trop loin",
+    "date": "2026-12-27"
   }
 ]
