@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Être au four et au moulin",
-    "date": "2026-10-28"
-  },
-  {
-    "expression": "Mener une vie de bâton de chaise",
-    "date": "2026-10-28"
-  },
-  {
-    "expression": "Se bercer d'illusions",
-    "date": "2026-10-28"
-  },
-  {
-    "expression": "Tailler une bavette",
-    "date": "2026-10-28"
-  },
-  {
-    "expression": "S'en tirer à bon compte",
-    "date": "2026-10-28"
-  },
-  {
     "expression": "Briller par son absence",
     "date": "2026-10-29"
   },
@@ -958,5 +938,25 @@
   {
     "expression": "Pousser le bouchon trop loin",
     "date": "2026-12-27"
+  },
+  {
+    "expression": "Mettre cartes sur table",
+    "date": "2026-12-28"
+  },
+  {
+    "expression": "Tirer au clair",
+    "date": "2026-12-28"
+  },
+  {
+    "expression": "Prendre un coup de vieux",
+    "date": "2026-12-28"
+  },
+  {
+    "expression": "Faire marche arrière",
+    "date": "2026-12-28"
+  },
+  {
+    "expression": "Perdre la face",
+    "date": "2026-12-28"
   }
 ]
