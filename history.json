@@ -1,25 +1,5 @@
 [
   {
-    "expression": "Briller par son absence",
-    "date": "2026-10-29"
-  },
-  {
-    "expression": "En savoir un rayon",
-    "date": "2026-10-29"
-  },
-  {
-    "expression": "Passer l'éponge",
-    "date": "2026-10-29"
-  },
-  {
-    "expression": "Brûler le pavé",
-    "date": "2026-10-29"
-  },
-  {
-    "expression": "Faire bonnet blanc et blanc bonnet",
-    "date": "2026-10-29"
-  },
-  {
     "expression": "S'attirer les foudres de",
     "date": "2026-10-30"
   },
@@ -958,5 +938,25 @@
   {
     "expression": "Perdre la face",
     "date": "2026-12-28"
+  },
+  {
+    "expression": "Reprendre du poil de la bête",
+    "date": "2026-12-29"
+  },
+  {
+    "expression": "Tomber sur un os",
+    "date": "2026-12-29"
+  },
+  {
+    "expression": "Tourner le couteau dans la plaie",
+    "date": "2026-12-29"
+  },
+  {
+    "expression": "S'en laver les mains",
+    "date": "2026-12-29"
+  },
+  {
+    "expression": "Faire marcher quelqu'un",
+    "date": "2026-12-29"
   }
 ]
