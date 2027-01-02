@@ -1,65 +1,5 @@
 [
   {
-    "expression": "S'attirer les foudres de",
-    "date": "2026-10-30"
-  },
-  {
-    "expression": "Faire bande à part",
-    "date": "2026-10-30"
-  },
-  {
-    "expression": "En avoir le cœur net",
-    "date": "2026-10-30"
-  },
-  {
-    "expression": "Passer au peigne fin",
-    "date": "2026-10-30"
-  },
-  {
-    "expression": "Tenir les cordons de la bourse",
-    "date": "2026-10-30"
-  },
-  {
-    "expression": "Prendre de court",
-    "date": "2026-11-01"
-  },
-  {
-    "expression": "Faire fausse route",
-    "date": "2026-11-01"
-  },
-  {
-    "expression": "Mettre la barre haut",
-    "date": "2026-11-01"
-  },
-  {
-    "expression": "Se ranger à l'avis de",
-    "date": "2026-11-01"
-  },
-  {
-    "expression": "Faire tache d'huile",
-    "date": "2026-11-01"
-  },
-  {
-    "expression": "Avoir droit de cité",
-    "date": "2026-11-02"
-  },
-  {
-    "expression": "Tenir le crachoir",
-    "date": "2026-11-02"
-  },
-  {
-    "expression": "Mettre sous le boisseau",
-    "date": "2026-11-02"
-  },
-  {
-    "expression": "Tailler des croupières à quelqu'un",
-    "date": "2026-11-02"
-  },
-  {
-    "expression": "Faire chou gras de quelque chose",
-    "date": "2026-11-02"
-  },
-  {
     "expression": "Enfoncer une porte ouverte",
     "date": "2026-11-03"
   },
@@ -958,5 +898,25 @@
   {
     "expression": "Faire marcher quelqu'un",
     "date": "2026-12-29"
+  },
+  {
+    "expression": "Brûler les étapes",
+    "date": "2027-01-02"
+  },
+  {
+    "expression": "Sauter le pas",
+    "date": "2027-01-02"
+  },
+  {
+    "expression": "Mettre le paquet",
+    "date": "2027-01-02"
+  },
+  {
+    "expression": "Tirer un trait sur",
+    "date": "2027-01-02"
+  },
+  {
+    "expression": "Mettre la barre haut",
+    "date": "2027-01-02"
   }
 ]
